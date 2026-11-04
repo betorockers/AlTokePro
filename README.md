@@ -212,6 +212,6 @@ sequenceDiagram
 <div align="center">
   <p style="color: #64748b; font-size: 13px;">
     Desarrollado y mantenido por <b>BetoGraf Tech Solutions</b> &bull; Versión Oficial WMS Cloud v3.0.4.11 Enterprise<br />
-    Soporte Técnico Oficial: <a href="mailto:contacto@betograf.cl">contacto@betograf.cl</a> &bull; <a href="https://betograf.cl">https://betograf.cl</a>
+    Soporte Técnico Oficial: <a href="mailto:contacto@betograf.cl">contacto@betograf.cl</a> &bull; WhatsApp Mesa de Ayuda: <a href="https://wa.me/56933445244">+56 9 3344 5244</a> &bull; <a href="https://betograf.cl">https://betograf.cl</a>
   </p>
 </div>

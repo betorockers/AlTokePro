@@ -117,5 +117,5 @@ Por políticas de producto, la integración entre AlToke Pro y BetoGraf Almacene
 Para dudas de integración, generación de códigos de activación o soporte técnico avanzado:
 - **Portal de Clientes:** [https://betograf.cl/soporte](https://betograf.cl/soporte)
 - **Email Técnico:** `soporte@betograf.cl` / `contacto@betograf.cl`
-- **WhatsApp Mesa de Ayuda:** +56 9 8765 4321
+- **WhatsApp Mesa de Ayuda:** [+56 9 3344 5244](https://wa.me/56933445244)
 
