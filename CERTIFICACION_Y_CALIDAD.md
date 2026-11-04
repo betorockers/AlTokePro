@@ -94,3 +94,4 @@ La privacidad de los datos de inventario, costos de adquisición y márgenes com
     Certificación de Software e Ingeniería &bull; BetoGraf Tech Solutions &bull; Versión 3.0.4.11 Enterprise
   </p>
 </div>
+

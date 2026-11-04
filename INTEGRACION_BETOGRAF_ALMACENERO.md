@@ -118,3 +118,4 @@ Para dudas de integración, generación de códigos de activación o soporte té
 - **Portal de Clientes:** [https://betograf.cl/soporte](https://betograf.cl/soporte)
 - **Email Técnico:** `soporte@betograf.cl` / `contacto@betograf.cl`
 - **WhatsApp Mesa de Ayuda:** +56 9 8765 4321
+
