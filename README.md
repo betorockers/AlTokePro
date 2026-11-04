@@ -187,7 +187,7 @@ sequenceDiagram
 | **Backend REST API** | FastAPI (Python 3.10+), Pydantic v2, Uvicorn | Endpoints asíncronos de alta concurrencia, validación JWT, pasarela de suscripciones Mercado Pago. |
 | **Base de Datos & Auth** | Supabase (PostgreSQL 15), Supabase Auth | Políticas estrictas de Row Level Security (RLS) por usuario y sucursal. Multi-tenancy blindado. |
 | **Integración POS** | SQLite WAL, Fernet AES-128, Python Background Worker | Cola de sincronización outbox local, reintentos exponenciales y firma criptográfica HMAC SHA-256. |
-| **Hosting & Infraestructura** | Vercel (Edge Frontend) + Render (API Web Service) | Despliegue continuo CI/CD automático ante commits en rama `main`. |
+| **Infraestructura Cloud** | Nube Empresarial de Alta Disponibilidad | Red geodistribuida con protección anti-DDoS, cifrado TLS de extremo a extremo y 99.9% de disponibilidad operativa. |
 
 ---
 

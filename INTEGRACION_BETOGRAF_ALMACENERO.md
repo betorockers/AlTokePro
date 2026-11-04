@@ -19,8 +19,8 @@ La integración entre **AlToke Pro** (WMS Cloud PWA) y **BetoGraf Almacenero POS
 ┌────────────────────────────────────────────────────────┐
 │                   ALTOKE PRO (CLOUD)                  │
 │  - Progressive Web App (atp.betograf.cl)              │
-│  - Base de Datos Supabase PostgreSQL 15 con RLS       │
-│  - API REST FastAPI (api-backend)                     │
+│  - Base de Datos Cloud PostgreSQL con RLS             │
+│  - API REST Segura de Alta Disponibilidad             │
 └──────────────────────────┬─────────────────────────────┘
                            │
                  HTTPS / Supabase REST
