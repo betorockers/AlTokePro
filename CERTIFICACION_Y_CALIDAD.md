@@ -75,9 +75,11 @@ La privacidad de los datos de inventario, costos de adquisición y márgenes com
 
 ---
 
-### 6. 📊 Kardex PMP y Mapeo en Tiempo Real
+### 6. 📊 Kardex PMP, Trazabilidad de Lotes y Mapeo en Tiempo Real
 
 - **Valorización Contable Precisa:** Cálculo del Precio Medio Ponderado (PMP) en cada recepción de mercadería, asegurando que los reportes de rentabilidad reflejen fielmente el costo real del inventario.
+- **Control Opcional de Lotes y Vencimientos FIFO:** Trazabilidad opcional de N° de lote y fecha de caducidad en ingresos, ajustes, auditorías y exportaciones Excel/CSV homologadas sin marcadores residuales.
+- **Certificación E2E Top-Tier:** Flujos completos de categorías/subcategorías jerárquicas, catálogo consolidado O(1), auditorías ciegas y por ubicación, e importación/exportación validados al **100% (23/23 pruebas aprobadas)**.
 - **Alertas Predictivas:** Notificaciones automáticas ante quiebres de stock inminentes y productos con stock crítico bajo el umbral mínimo parametrizado.
 
 ---

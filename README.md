@@ -103,11 +103,12 @@ Selecciona la modalidad de uso según la necesidad operativa de tu negocio:
   <img src="./manual_stores.png" alt="Gestión de Sucursales" width="85%" style="border-radius: 6px; border: 1px solid #e2e8f0;" />
 </div>
 
-### 3. 📷 Escáner Inteligente con Cámara Móvil y Pistolas USB
+### 3. 📷 Escáner Inteligente con Cámara Móvil, Categorías In-Situ y Pistolas USB
 - Escaneo continuo de alta velocidad impulsado por la librería `html5-qrcode` con selección inteligente de cámara trasera (modo `environment`).
 - Detección inmediata de códigos EAN-13, CODE-128, QR y códigos internos.
-- Retroalimentación auditiva (beep) y táctil para operarios en terreno.
-- Soporte para lectores de código de barras industriales USB y Bluetooth en modo emulación de teclado.
+- **Creación In-Situ de Categorías y Subcategorías:** Selector jerárquico en cascada (**Categoría Principal → Subcategoría**) con creación rápida dentro del mismo modal de escaneo sin perder los datos leídos.
+- **Trazabilidad Opcional por N° de Lote y Vencimiento FIFO:** Registro opcional de lote y caducidad desde el alta de productos, movimientos, reposición rápida de alertas e importación/exportación.
+- Retroalimentación auditiva (beep) y táctil para operarios en terreno, más soporte para lectores USB y Bluetooth en modo emulación de teclado.
 
 ### 4. 🏷️ Auditorías de Pasillo y Estantería con Códigos QR de Ubicación
 - Generación automática de etiquetas QR para pasillos, módulos y estantes de bodega.
@@ -132,9 +133,9 @@ Selecciona la modalidad de uso según la necesidad operativa de tu negocio:
   <img src="./manual_dashboard.png" alt="Dashboard Analítico AlToke Pro" width="85%" style="border-radius: 6px; border: 1px solid #e2e8f0;" />
 </div>
 
-### 7. 💵 Soporte Multi-Moneda y Exportación Contable
+### 7. 💵 Soporte Multi-Moneda y Exportación Contable Homologada
 - Moneda flexible configurable a nivel de cuenta (CLP, USD, EUR, etc.) con formato numérico adaptativo.
-- Exportación directa de inventarios, Kardex y auditorías a planillas Excel (`.xlsx`) y archivos CSV estructurados con un solo clic.
+- Exportación e importación directa de inventarios, lotes, categorías/subcategorías y auditorías a planillas Excel (`.xlsx`) y archivos CSV estructurados 100% homologados con BetoGraf Almacenero POS (cabeceras limpias `Codigo`, `Categoria`, `Subcategoria`, `Lote`, sin marcadores `'N/A'`).
 
 ---
 
@@ -206,6 +207,8 @@ sequenceDiagram
 - 🛡️ **[CERTIFICACION_Y_CALIDAD.md](./CERTIFICACION_Y_CALIDAD.md):** Dictamen de certificación de calidad de software, pruebas unitarias y seguridad de datos.
 - 📋 **[manual_usuario.md](./manual_usuario.md):** Manual de uso operativo para cajeros, bodegueros y jefes de local.
 - 📱 **[descripcion_play_store.md](./descripcion_play_store.md):** Ficha técnica para publicación en tiendas de aplicaciones.
+- 📄 **[Términos y Condiciones de Servicio](https://atp.betograf.cl/terminos-de-servicio):** Marco legal comercial, planes de suscripción y políticas de comerciante (BetoGraf SpA).
+- 🔒 **[Política de Privacidad](https://atp.betograf.cl/politica-privacidad):** Gobernanza, protección y derechos sobre los datos del usuario.
 
 ---
 
