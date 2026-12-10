@@ -67,9 +67,9 @@ Selecciona la modalidad de uso según la necesidad operativa de tu negocio:
             <img src="https://img.shields.io/badge/Descargar-AlTokePro.apk-10b981?style=for-the-badge&logo=android&logoColor=white" alt="Descargar APK" />
           </a>
           <br /><br />
-          <b>Instalador Directo Android</b><br />
-          <small style="color: #64748b;">Paquete APK nativo optimizado con aceleración de cámara para lectores de código de barras y terminales industriales de bodega.</small><br />
-          <span style="display: inline-block; margin-top: 8px; padding: 2px 8px; background-color: #ecfdf5; color: #047857; font-size: 11px; border-radius: 4px; font-family: monospace;">Peso: 4.99 MB (Ultra-Ligero)</span>
+          <b>Instalador Directo Android (v3.0.0)</b><br />
+          <small style="color: #64748b;">Paquete APK nativo firmado y optimizado con aceleración de cámara para lectores de código de barras y terminales industriales de bodega.</small><br />
+          <span style="display: inline-block; margin-top: 8px; padding: 2px 8px; background-color: #ecfdf5; color: #047857; font-size: 11px; border-radius: 4px; font-family: monospace;">Peso: 4.77 MB (Ultra-Ligero)</span>
         </td>
         <td align="center" style="padding: 20px; border: 1px solid #e2e8f0; vertical-align: top;">
           <a href="./INTEGRACION_BETOGRAF_ALMACENERO.md">

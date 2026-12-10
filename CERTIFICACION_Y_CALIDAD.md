@@ -37,7 +37,7 @@
 
 Los inventarios y auditorías no se hacen detrás de un escritorio; se hacen en los pasillos de bodega y en las estanterías:
 - **Tecnología Progressive Web App (PWA):** No requiere descargas pesadas de 500 MB ni complejas configuraciones de red. Cualquier trabajador con un smartphone Android, iPhone, tablet o computador puede ingresar a `atp.betograf.cl` e instalar la app en su pantalla de inicio en 3 segundos.
-- **Peso Ultra-Ligero:** La aplicación móvil APK pesa tan solo **4.99 MB**, comparada con soluciones corporativas que superan los 250 MB.
+- **Peso Ultra-Ligero:** La aplicación móvil APK v3.0.0 pesa tan solo **4.77 MB**, comparada con soluciones corporativas que superan los 250 MB.
 - **Rendimiento Edge con Next.js 14:** Carga instantánea de interfaces gracias a renderizado optimizado y caché distribuida.
 
 ---
